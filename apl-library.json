@@ -1,20 +1,20 @@
 {
-  "name": "grintools",
-  "package": "grintools",
-  "version": "1.0.0",
-  "title": "مكتبة grintools — مكتبة grintools للغة APL للغة APL",
-  "description": "مكتبة grintools للغة APL. كلمات عربية للغة APL تلف حزمة grintools.",
-  "entry": "grintools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "grintools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "grintools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-grintools"
+ "name": "grintools",
+ "package": "grintools",
+ "version": "1.0.0",
+ "title": "مكتبة grintools للغة APL",
+ "description": "مكتبة grintools للغة APL. كلمات عربية للغة APL تلف حزمة grintools.",
+ "entry": "grintools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "grintools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "grintools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-grintools"
 }
