@@ -3,7 +3,7 @@
  "package": "grintools",
  "version": "1.0.0",
  "title": "مكتبة grintools للغة APL",
- "description": "مكتبة grintools للغة APL. كلمات عربية للغة APL تلف حزمة grintools.",
+ "description": "استدلال في نظرية التعرّف العامة بأسماء عربية: رسم التحيّز وألوانه.",
  "entry": "grintools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
